@@ -1,0 +1,11 @@
+uploads/*
+processed/*
+!uploads/.gitkeep
+!processed/.gitkeep
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+*.zip
+.fly/
